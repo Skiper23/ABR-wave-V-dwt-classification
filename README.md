@@ -1,7 +1,7 @@
 ﻿# ABR Wave V Classification: Supplementary Methodology Code
 
 ## Overview
-This repository contains the implementation used for methodology transparency in a Scientific Reports manuscript on ABR wave V classification. It covers the computational stages after ROI extraction and supports systematic comparisons across wavelet and ROI-size configurations.
+This repository contains the implementation used for methodology transparency in a manuscript on ABR wave V classification. It covers the computational stages after ROI extraction and supports systematic comparisons across wavelet and ROI-size configurations.
 
 The code is provided for:
 - Methodological inspection
@@ -87,7 +87,7 @@ Please cite and interpret results with the following constraints:
   - Generates wavelet representations/templates used later in feature extraction and classification
 
 ## Citation
-If you use this code, please cite the corresponding Scientific Reports article and reference this repository version.
+If you use this code, please cite the corresponding article and reference this repository version.
 
 ## Environment
 Python 3.10, CPU-only. GPU acceleration (CuPy) was used internally
